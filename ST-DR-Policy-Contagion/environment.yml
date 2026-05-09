@@ -1,0 +1,23 @@
+name: stdr-env
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - numpy=1.23.5
+  - scipy=1.10.1
+  - pandas=2.0.0
+  - scikit-learn=1.2.2
+  - networkx=3.1
+  - matplotlib=3.7.1
+  - seaborn=0.12.2
+  - pytorch=2.0.0
+  - cpuonly # GPU 버전이 필요한 경우 이를 제거하고 cudatoolkit 추가
+  - hmmlearn=0.3.0
+  - tqdm=4.65.0
+  - pyyaml=6.0
+  - pip:
+    - torch-geometric # GCN 관련 확장 라이브러리가 필요한 경우
+    - torch-scatter
+    - torch-sparse
